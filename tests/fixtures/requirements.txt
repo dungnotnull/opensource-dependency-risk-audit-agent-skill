@@ -1,0 +1,7 @@
+requests==2.27.1
+flask>=2.0.0
+django>=3.2,<4.0
+# a comment line
+-e git+https://github.com/example/repo.git#egg=example
+celery~=5.2.0
+numpy

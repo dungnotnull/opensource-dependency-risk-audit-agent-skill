@@ -1,0 +1,12 @@
+[package]
+name = "demo-rs"
+version = "0.1.0"
+license = "Apache-2.0"
+
+[dependencies]
+serde = "1.0.130"
+tokio = { version = "1.14.0", features = ["full"] }
+regex = "1.5.4"
+
+[dev-dependencies]
+criterion = "0.3"

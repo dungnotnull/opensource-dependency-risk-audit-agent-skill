@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opensource-dependency-risk-audit"
+version = "1.0.0"
+description = "Score dependency health, CVE exposure, and license compliance across a project's SBOM against named frameworks."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "opensource-dependency-risk-audit contributors" }]
+keywords = ["sbom", "dependency", "cve", "license", "security", "supply-chain", "spdx", "openssf"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Security",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = []
+
+[project.optional-dependencies]
+crawl = ["crawl4ai>=0.3"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+dependency-audit = "tools.cli:main"
+
+[tool.setuptools]
+packages = ["tools"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
